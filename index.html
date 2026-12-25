@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Κατερίνα Αργυροπούλου — Μηχανολόγος Μηχανικός Τ.Ε. με πολυετή εμπειρία σε τεχνικές λειτουργίες, συντήρηση εγκαταστάσεων και φωτοβολταϊκά έργα.">
+<meta name="description" content="Κατερίνα Αργυροπούλου (Katerina Argyropoulou), Μηχανολόγος Μηχανικός Τ.Ε.: τεχνικές λειτουργίες, συντήρηση εγκαταστάσεων και φωτοβολταϊκά έργα.">
 <meta name="theme-color" content="#202a33">
-<title>Κατερίνα Αργυροπούλου | Technical Operations & Renewable Energy</title>
+<title>Κατερίνα Αργυροπούλου | Μηχανολόγος Μηχανικός Τ.Ε.</title>
+<link rel="canonical" href="https://katerina-argyropoulou.gr/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Κατερίνα Αργυροπούλου | Katerina Argyropoulou">
+<meta property="og:description" content="Μηχανολόγος Μηχανικός Τ.Ε. — τεχνικές λειτουργίες, συντήρηση εγκαταστάσεων και φωτοβολταϊκά έργα.">
+<meta property="og:url" content="https://katerina-argyropoulou.gr/">
+<meta property="og:locale" content="el_GR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://katerina-argyropoulou.gr/#profilepage","url":"https://katerina-argyropoulou.gr/","name":"Κατερίνα Αργυροπούλου — Επαγγελματικό προφίλ","inLanguage":"el","mainEntity":{"@type":"Person","@id":"https://katerina-argyropoulou.gr/#person","name":"Κατερίνα Αργυροπούλου","alternateName":"Katerina Argyropoulou","url":"https://katerina-argyropoulou.gr/","jobTitle":"Μηχανολόγος Μηχανικός Τ.Ε.","description":"Μηχανολόγος Μηχανικός Τ.Ε. με εμπειρία σε τεχνικές λειτουργίες, συντήρηση εγκαταστάσεων και φωτοβολταϊκά έργα.","knowsAbout":["Technical operations","Facilities maintenance","Photovoltaic projects","Renewable energy","PV monitoring"]}}</script>
 <style>
 :root{
   --bg:#eef1f0;
@@ -133,6 +141,7 @@ h2{margin-bottom:0;color:var(--ink);font-size:clamp(2rem,4vw,3.45rem);line-heigh
  .container{width:min(calc(100% - 28px),var(--max))}.section{padding:78px 0}.nav{min-height:68px}.brand{min-width:0}.brand-copy strong{font-size:.86rem}.brand-copy small{display:none}.actions{gap:6px}.lang{padding:7px 8px}.hero{padding:58px 0 72px}.hero-grid{gap:44px}.hero h1{font-size:clamp(2.35rem,10.5vw,3.25rem);line-height:1}.hero-lead{font-size:1rem}.portrait-wrap{width:min(88%,330px);padding:10px;border-radius:26px}.portrait{border-radius:18px;clip-path:inset(0 round 18px)}.hero-badge{left:-4px;width:155px}.metrics{margin-top:58px;grid-template-columns:1fr}.metric{min-height:112px;border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}.metric:last-child{border-bottom:0}.profile-grid{gap:42px}.cards,.impact-grid{grid-template-columns:1fr}.card{min-height:auto}.role{grid-template-columns:1fr;gap:10px;padding:38px 0}.download-card{padding:31px 24px}.download-actions .btn{width:100%}.footer-grid{align-items:flex-start;flex-direction:column}.contact-link{font-size:.86rem}.hero-contact{flex-direction:column;gap:10px}
 }
 </style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -271,7 +280,7 @@ en:{brand:'Mechanical Engineer',navProfile:'Profile',navExpertise:'Expertise',na
 };
 let lang='el';
 const langBtn=document.querySelector('.lang');
-function applyLanguage(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(T[lang][k])el.textContent=T[lang][k]});langBtn.innerHTML=lang==='el'?'<b>EL</b> / EN':'EL / <b>EN</b>';document.querySelectorAll('.cv-download[data-cv="gr"],.cv-download[data-cv="en"]').forEach(()=>{});document.querySelectorAll('.auto-cv').forEach(b=>b.dataset.cv=lang==='el'?'gr':'en');document.title=lang==='el'?'Κατερίνα Αργυροπούλου | Technical Operations & Renewable Energy':'Katerina Argyropoulou | Technical Operations & Renewable Energy'}
+function applyLanguage(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(T[lang][k])el.textContent=T[lang][k]});langBtn.innerHTML=lang==='el'?'<b>EL</b> / EN':'EL / <b>EN</b>';document.querySelectorAll('.cv-download[data-cv="gr"],.cv-download[data-cv="en"]').forEach(()=>{});document.querySelectorAll('.auto-cv').forEach(b=>b.dataset.cv=lang==='el'?'gr':'en');document.title=lang==='el'?'Κατερίνα Αργυροπούλου | Μηχανολόγος Μηχανικός Τ.Ε.':'Katerina Argyropoulou | Mechanical Engineer T.E.'}
 langBtn.addEventListener('click',()=>applyLanguage(lang==='el'?'en':'el'));
 function downloadCV(which){const b64=PDFs[which];const bin=atob(b64);const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);const blob=new Blob([bytes],{type:'application/pdf'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=which==='gr'?'Katerina_Argyropoulou_CV_GR.pdf':'Katerina_Argyropoulou_CV_EN.pdf';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
 document.querySelectorAll('.cv-download').forEach(btn=>btn.addEventListener('click',()=>downloadCV(btn.dataset.cv||(lang==='el'?'gr':'en'))));
